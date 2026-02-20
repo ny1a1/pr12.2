@@ -1,0 +1,13 @@
+rule "Обслуговування TD через HTTP"
+when
+    HTTPRequest received
+then
+    val requestPath = received.path
+    if (requestPath.startsWith("/wot/td/")) {
+        val itemName = requestPath.replace("/wot/td/", "")
+        
+        val td = executeCommandLine("/usr/bin/python3 /openhab_conf/td_generator.py " + itemName + " --stdout")
+        
+        sendHttpResponse(received, 200, "application/ld+json", td)
+    }
+end

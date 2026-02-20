@@ -1,0 +1,36 @@
+{
+  "@context": "https://www.w3.org/2019/wot/td/v1",
+  "title": "KitchenLight",
+  "security": [
+    {
+      "scheme": "nosec"
+    }
+  ],
+  "properties": {
+    "status": {
+      "type": "boolean",
+      "forms": [
+        {
+          "href": "http://localhost:8080/rest/items/KitchenLight",
+          "contentType": "application/json"
+        }
+      ]
+    }
+  },
+  "actions": {
+    "toggle": {
+      "forms": [
+        {
+          "href": "http://localhost:8080/rest/items/KitchenLight",
+          "contentType": "text/plain"
+        }
+      ]
+    }
+  },
+  "links": [
+    {
+      "rel": "directory",
+      "href": "http://localhost:8080/static/td-directory.json"
+    }
+  ]
+}

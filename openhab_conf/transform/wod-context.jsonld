@@ -1,0 +1,7 @@
+{
+  "@context": {
+    "td": "https://www.w3.org/2019/wot/td#",
+    "sosa": "http://www.w3.org/ns/sosa/",
+    "schema": "http://schema.org/"
+  }
+}

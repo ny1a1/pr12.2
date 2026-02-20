@@ -1,0 +1,2 @@
+Switch LivingRoomLight "Living Room Light"  { semantic="Lightbulb", metadata="location:LivingRoom" }
+Switch KitchenLight "Kitchen Light"        { semantic="Lightbulb", metadata="location:Kitchen" }

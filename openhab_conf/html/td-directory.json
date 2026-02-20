@@ -1,0 +1,16 @@
+{
+  "things": [
+    {
+      "id": "LivingRoomLight",
+      "type": "Lightbulb",
+      "location": "Unknown",
+      "td": "http://localhost:8080/static/td-LivingRoomLight.json"
+    },
+    {
+      "id": "KitchenLight",
+      "type": "Lightbulb",
+      "location": "Unknown",
+      "td": "http://localhost:8080/static/td-KitchenLight.json"
+    }
+  ]
+}
